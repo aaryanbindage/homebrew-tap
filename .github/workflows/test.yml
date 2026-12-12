@@ -26,6 +26,8 @@ jobs:
         run: |
           for c in Casks/*.rb; do
             n=$(basename "$c" .rb)
+            # Apple-silicon-only casks can't install on the Intel runner
+            if grep -q "depends_on arch: :arm64" "$c" && [ "$(uname -m)" = x86_64 ]; then echo "skip $n on Intel"; continue; fi
             brew install --cask "aaryanbindage/tap/$n"
             test -n "$(find /Applications -maxdepth 1 -iname "$n*.app")"
             brew uninstall --cask "aaryanbindage/tap/$n"
