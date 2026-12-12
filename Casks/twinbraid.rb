@@ -1,9 +1,9 @@
 cask "twinbraid" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.2"
-  sha256 arm:   "2c0dccfec4f24779b8e1390715f724f19e789bb466a4ed3963e78d37aa24730e",
-         intel: "0127d641eade81edaf9ca98fec9b562f8aac73ffdd544a1ef75bf2ce0a035f3c"
+  version "0.3.0"
+  sha256 arm:   "7bc6aca46c051f3508c169de51f69bac4a153a1b286459ccc083ed4c35556da2",
+         intel: "fd97338507132ec211fc058c3970e90af403c35a2337a13c925633f24de48441"
 
   url "https://github.com/aaryanbindage/twinbraid/releases/download/v#{version}/Twinbraid-#{version}-mac-#{arch}.dmg"
   name "Twinbraid"
