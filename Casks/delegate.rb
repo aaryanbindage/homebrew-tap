@@ -14,7 +14,7 @@ cask "delegate" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :big_sur
+  depends_on :macos
 
   app "Delegate.app"
   binary "#{appdir}/Delegate.app/Contents/MacOS/Delegate", target: "delegate"
